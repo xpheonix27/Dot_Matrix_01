@@ -1,0 +1,4 @@
+*.o
+gbemu_bin
+tests/roms/
+.clangd

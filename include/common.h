@@ -13,5 +13,6 @@ typedef uint64_t u64;
 #define BIT(a, n) ((a & (1 << n)) ? 1 : 0)
 #define BIT_SET(a, n, on) (on ? a |= a &= ~(1 << n))
 #define BETWEEN(a, b, c) ((a>=b) && (a<=c))
+#define NO_IMPL { fprintf(stderr, "NOT IMPLEMENTED YET...\n"); exit(-5); }
 
 void delay(u32 ms);
